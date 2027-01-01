@@ -91,13 +91,11 @@ Compatible with pino, bunyan, winston JSON format.
 ### PM2
 
 ```bash
-pm2 start ecosystem.config.js
+pm2 start ecosystem.config.json
 pm2 save
 ```
 
-### GitHub Actions
-
-Add `SSH_PRIVATE_KEY` secret to repository. Push to `main` triggers deploy.
+Repository updates do not deploy the app automatically.
 
 ## Environment
 
